@@ -12,6 +12,10 @@ npm ci
 npm run hooks
 ```
 
+`@typescript/native` is TypeScript 7 and provides `tsc` (type-checking). The
+`typescript` name holds the TypeScript 6 API that typescript-eslint still requires.
+Keep the native alias name: npm links its `tsc` first by path order.
+
 ## Commands
 
 - Full local gates: `npm run ci`
